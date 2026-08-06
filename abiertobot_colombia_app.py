@@ -479,6 +479,6 @@ st.markdown("""
 <div style="text-align:center; color:#7f8c8d; font-size:0.8rem; margin-top:2rem; padding-top:1rem; border-top:1px solid #ecf0f1;">
     <b>AbiertoBot Colombia</b> — Proyecto presentado al Concurso <b>Datos al Ecosistema 2026: IA para Colombia</b><br>
     Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC) | Portal Nacional de Datos Abiertos: datos.gov.co<br>
-    Equipo: [Nombre del Equipo] | Repositorio: github.com/[usuario]/abiertobot-colombia | Licencia: MIT
+    Equipo: [Diego Clavijo H, Paola Garzón R] | Repositorio: https://github.com/diefclahur/Proyecto-IA-Asistente-Datos-al-Ecosistema-CO-2026 | Licencia: MIT
 </div>
 """, unsafe_allow_html=True)
